@@ -1,0 +1,155 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "poppins", sans-serif;
+}
+
+.content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.left {
+  width: 30%;
+  height: 100vh;
+  background-image: url(./imgs/login-bg-6.jpg);
+  background-size: cover;
+  background-position: center;
+  width: 30%;
+  height: 100vh;
+  position: relative;
+
+  .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.211);
+  }
+
+  h1 {
+    font-family: "poppins", sans-serif;
+    color: white;
+    font-weight: 400;
+    margin-top: 30px;
+    position: absolute;
+    top: 170px;
+    left: 30px;
+  }
+  img {
+    position: absolute;
+    top: 40px;
+    left: 30px;
+  }
+}
+
+.right {
+  width: 70%;
+  height: 100vh;
+  background-color: rgb(17, 20, 24);
+  padding: 120px;
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 15px;
+}
+a{
+  color: #0d6dfd;
+}
+.log-with {
+  display: flex;
+  font-weight: 500;
+  gap: 5px;
+
+  
+
+  .apple {
+  background-color: #6c757d;
+  align-content: center;
+  padding: 5px 15px;
+  border-radius: 10px;
+  
+}
+.google{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #0d6dfd;
+  border-radius: 10px;
+  padding: 10px 16px;
+  
+  
+ }
+ .google button{
+  background-color:#0d6dfd ;
+  border: none;
+  
+  font-size: 1rem;
+  font-weight: 500;
+    
+ }
+ .google i{
+  color: white;
+  size: 24px;
+ }
+}
+.log-with .apple i{
+  
+    color: white;
+    font-size: 30px;
+  
+}
+
+h3,
+p,
+button,
+label {
+  color: white;
+}
+
+.line{
+  position: relative;
+}
+hr {
+  width: 500px;
+  margin-top: 20px;
+  color: #636363;
+}
+
+.line p{
+  background-color: rgb(17, 20, 24);
+  position: absolute;
+  top: 7px;
+  left: 50px;
+  color: #ffffff80;
+
+
+}
+
+input {
+  width: 60%;
+  background-color: #232a31;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  padding: 10px;
+}
+
+
+.log-in {
+           width:15%;
+            background-color: #0d6dfd;
+            color: white;
+            border: none;
+            padding: 16px;
+            border-radius: 10px;
+            font-size: 16px;
+            font-weight: 500;
+            margin-top: 15px;
+}
